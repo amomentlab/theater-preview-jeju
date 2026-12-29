@@ -1,0 +1,225 @@
+{
+ "id": "jeju_munye_small",
+ "name": "제주문예회관 소극장",
+ "glb": "venues/jeju_munye_small/jeju_munye_small.glb",
+ "region": "제주 제주시",
+ "kind": "blackbox",
+ "seats_spec": 70,
+ "seats_built": 70,
+ "fixtures_built": 0,
+ "info": "제주문예회관 소극장 — 조사(spec.json) 기반 자동 생성. 좌석 70석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 4.7,
+ "screen": [
+  0,
+  1.9000000000000001,
+  -2.225
+ ],
+ "dims": {
+  "name": "제주문예회관 소극장",
+  "stageW": 14.4,
+  "stageD": 4.45,
+  "stageH": 0.3,
+  "apronD": 0.0,
+  "proW": 14.4,
+  "proH": 6.0,
+  "houseW": 16.0,
+  "houseD": 10.5,
+  "ceilH": 6.0,
+  "roomD": 5.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 5.0,
+ "hang_h": 5.3,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 20,
+ "sources": [
+  "refs/blog_naver_paivenue_소극장좌석배치도(누리집출처).jpg",
+  "refs/blog_naver_paivenue_소극장전경(누리집출처).jpg",
+  "refs/site_2_02.jpg",
+  "refs/site_sub2_img_1.jpg (건물 배치도)",
+  "refs/blog_naver_tankhall_01.jpg",
+  "refs/blog_naver_tankhall_03.jpg",
+  "refs/blog_naver_tankhall_04.jpg",
+  "refs/blog_naver_tankhall_05.jpg",
+  "refs/blog_naver_tankhall_06.jpg",
+  "refs/blog_naver_tankhall_09.jpg"
+ ],
+ "build_log": [
+  "좌석 생성 70석 (spec seats_total=70)",
+  "라인셋 배경막 높이 8.5 → 4.7 (그리드 5.00m(spec stage.grid_height)−0.3)",
+  "라인셋 머리막 높이 8.5 → 4.7 (그리드 5.00m(spec stage.grid_height)−0.3)",
+  "라인셋 2개 (배튼 높이 [가정] 8.5m)",
+  "[가정] 무대 위 조명 1 높이 없음 → 8.5m",
+  "걸이 무대 위 조명 1 높이 8.5 → 4.7 (그리드 5.00m(spec stage.grid_height)−0.3)",
+  "[가정] 무대 위 조명 2 높이 없음 → 8.5m",
+  "걸이 무대 위 조명 2 높이 8.5 → 4.7 (그리드 5.00m(spec stage.grid_height)−0.3)",
+  "[가정] 무대 위 조명 3 높이 없음 → 8.5m",
+  "걸이 무대 위 조명 3 높이 8.5 → 4.7 (그리드 5.00m(spec stage.grid_height)−0.3)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "무대 위 조명 1",
+   "kind": "light",
+   "z": -0.5,
+   "y": 4.7,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 8.5,
+   "clamp_by": "그리드 5.00m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "무대 위 조명 2",
+   "kind": "light",
+   "z": -2.2,
+   "y": 4.7,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 8.5,
+   "clamp_by": "그리드 5.00m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "무대 위 조명 3",
+   "kind": "light",
+   "z": -3.8,
+   "y": 4.7,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 8.5,
+   "clamp_by": "그리드 5.00m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "객석 위 조명 1",
+   "kind": "light",
+   "z": 2.5,
+   "y": 5.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 위 조명 2",
+   "kind": "light",
+   "z": 5.0,
+   "y": 5.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "배경막(검정 벽 앞)",
+   "kind": "fly",
+   "z": -4.2,
+   "y": 4.7,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 8.5,
+   "clamp_by": "그리드 5.00m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "머리막",
+   "kind": "fly",
+   "z": -0.3,
+   "y": 4.7,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 8.5,
+   "clamp_by": "그리드 5.00m(spec stage.grid_height)−0.3"
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -4.45,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

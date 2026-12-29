@@ -1,0 +1,176 @@
+{
+ "id": "jeju_hoeun",
+ "name": "제주호은아트센터 호은아트홀 — 기본 배치",
+ "glb": "venues/jeju_hoeun/jeju_hoeun.glb",
+ "region": "제주 제주시",
+ "kind": "blackbox",
+ "seats_spec": 100,
+ "seats_built": 100,
+ "fixtures_built": 0,
+ "info": "제주호은아트센터 호은아트홀 — 기본 배치 — 조사(spec.json) 기반 자동 생성. 좌석 100석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 4.0,
+ "screen": [
+  0,
+  1.9000000000000001,
+  -1.2
+ ],
+ "dims": {
+  "name": "제주호은아트센터 호은아트홀 — 기본 배치",
+  "stageW": 3.6,
+  "stageD": 2.4,
+  "stageH": 0.3,
+  "apronD": 0.0,
+  "proW": 3.6,
+  "proH": 5.0,
+  "houseW": 9.3,
+  "houseD": 13.6,
+  "ceilH": 5.0,
+  "roomD": 3.4
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 4.3,
+ "hang_h": 4.6,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 19,
+ "sources": [
+  "refs/site_평면도_2F_공연장.png",
+  "refs/site_hall_0163661ff6845.jpg",
+  "refs/site_hall_139265bd0e1f2.jpg",
+  "refs/site_hall_3339834d890f4.jpg",
+  "refs/site_hall_37ac9a07da37a.jpg",
+  "refs/site_hall_63648c6fba3d2.jpg",
+  "refs/site_hall_844a71c3ba418.jpg",
+  "refs/site_hall_9ce934d61b1bc.jpg",
+  "refs/site_hall_a198843c05001.jpg",
+  "refs/site_hall_e2b866ea0c2a3.jpg",
+  "refs/site_hall_fd27ce1b77cf7.jpg"
+ ],
+ "build_log": [
+  "좌석 생성 100석 (spec seats_total=100)",
+  "라인셋 스크린 높이 8.5 → 4.0 (그리드 4.30m(spec stage.grid_height)−0.3)",
+  "라인셋 1개 (배튼 높이 [가정] 8.5m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "무대 위 조명",
+   "kind": "light",
+   "z": -1.2,
+   "y": 4.3,
+   "x0": -3.0,
+   "x1": 3.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 위 조명 1",
+   "kind": "light",
+   "z": 2.5,
+   "y": 4.3,
+   "x0": -3.0,
+   "x1": 3.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 위 조명 2",
+   "kind": "light",
+   "z": 6.5,
+   "y": 4.3,
+   "x0": -3.0,
+   "x1": 3.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "스크린",
+   "kind": "fly",
+   "z": -3.2,
+   "y": 4.0,
+   "x0": -3.0,
+   "x1": 3.0,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 8.5,
+   "clamp_by": "그리드 4.30m(spec stage.grid_height)−0.3"
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -2.4,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

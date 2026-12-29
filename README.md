@@ -53,19 +53,25 @@
 정적 파일이다. 아무 정적 호스팅(GitHub Pages 등)에 폴더째 올리거나, 로컬에서 `열기.command`(맥) 또는
 `python3 -m http.server` 후 `http://localhost:8000/index.html`. (GLB 를 읽으므로 `file://` 로 직접 열면 극장 모델이 안 뜬다)
 
-## 극장 (8곳 — 제주 8)
+## 극장 (14곳 — 제주 14)
 좌석 = 모델 좌석(공식 좌석) · 가정 = 공개 자료에 없어 [가정]으로 둔 값의 수 · 조사 노트 `venues/<id>/조사.md`. 공개 도면·기술자료·사진으로 세운 것이라 실제와 다를 수 있다 — 대관 전 극장 기술팀과 확인한다.
 다른 지역: [서울·경기·인천](https://amomentlab.github.io/theater-preview/) · [강원·충청](https://amomentlab.github.io/theater-preview-gangwon-chungcheong/) · [대구·경상·부산·울산](https://amomentlab.github.io/theater-preview-yeongnam/) · [전라·광주](https://amomentlab.github.io/theater-preview-honam/)
 
-### 제주 (8곳)
+### 제주 (14곳)
 - 김정문화회관 공연장 · 서귀포시 — 좌석 327석(공식 330) · 가정 25건 · `kimjeong_hall`
 - 서귀포예술의전당 대극장 · 서귀포시 — 좌석 800석(공식 802) · 가정 11건 · `seogwipo_arts_grand`
 - 서귀포예술의전당 소극장 · 서귀포시 — 좌석 190석(공식 190) · 가정 8건 · `seogwipo_arts_small`
+- 서귀포학생문화원 대강당 · 서귀포시 — 좌석 460석(공식 460) · 가정 22건 · `seogwipo_student_hall`
 - BeIN(비인) 제주콘텐츠진흥원 — 기본 배치 · 제주시 — 좌석 177석(공식 177) · 가정 14건 · `jeju_bein`
+- 제주난타극장 · 제주시 — 좌석 651석(공식 651) · 가정 20건 · `jeju_nanta`
 - 제주대학교 아라뮤즈홀 · 제주시 — 좌석 445석(공식 448) · 가정 9건 · `jnu_aramuse`
 - 제주문예회관 대극장 (제주특별자치도 문화예술진흥원) · 제주시 — 좌석 828석(공식 828) · 가정 18건 · `jeju_munye_grand`
+- 제주문예회관 소극장 · 제주시 — 좌석 70석(공식 70) · 가정 20건 · `jeju_munye_small`
 - 제주아트센터 대극장 · 제주시 — 좌석 1070석(공식 1070) · 가정 20건 · `jeju_artcenter`
 - 제주특별자치도 설문대여성문화센터 공연장 · 제주시 — 좌석 400석(공식 405) · 가정 18건 · `jeju_seolmundae`
+- 제주학생문화원 대극장 · 제주시 — 좌석 848석(공식 848) · 가정 22건 · `jeju_student_grand`
+- 제주한라대학교 한라아트홀 대극장 · 제주시 — 좌석 837석(공식 841) · 가정 24건 · `halla_arthall_grand`
+- 제주호은아트센터 호은아트홀 — 기본 배치 · 제주시 — 좌석 100석(공식 100) · 가정 19건 · `jeju_hoeun`
 
 
 ## ⚠️ 고지
