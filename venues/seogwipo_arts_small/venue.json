@@ -1,0 +1,392 @@
+{
+ "id": "seogwipo_arts_small",
+ "name": "서귀포예술의전당 소극장",
+ "glb": "venues/seogwipo_arts_small/seogwipo_arts_small.glb",
+ "region": "제주 서귀포시",
+ "kind": "proscenium",
+ "seats_spec": 190,
+ "seats_built": 190,
+ "fixtures_built": 63,
+ "info": "서귀포예술의전당 소극장 — 조사(spec.json) 기반 자동 생성. 좌석 190석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 63대 · 모델에 63대 작도",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 7.93,
+ "screen": [
+  0,
+  2.5300000000000002,
+  -4.0
+ ],
+ "dims": {
+  "name": "서귀포예술의전당 소극장",
+  "stageW": 15.5,
+  "stageD": 8.0,
+  "stageH": 0.93,
+  "apronD": 1.24,
+  "proW": 9.16,
+  "proH": 5.6,
+  "houseW": 12.6,
+  "houseD": 15.16,
+  "ceilH": 9.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3a40",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 63,
+ "fit_depth": 7.33,
+ "grid_h": 7.6,
+ "hang_h": 8.53,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 8,
+ "sources": [
+  "refs/unzip/소극장 무대도면/소극장  단면도.pdf",
+  "refs/unzip/소극장 무대도면/소극장  평면도.pdf",
+  "refs/site_소극장_좌석배치도.jpg",
+  "refs/unzip/소극장 기계설비.xlsx",
+  "refs/unzip/소극장 무대장비 리스트.xlsx",
+  "refs/unzip/소극장 조명기술 자료/2-1.소극장 조명장비 리스트.pdf",
+  "refs/unzip/소극장 조명기술 자료/2.2.소극장 조명회로도.pdf"
+ ],
+ "build_log": [
+  "좌석 생성 190석 (spec seats_total=190)",
+  "라인셋 18개 (배튼 높이 [가정] 7.73m)",
+  "[가정] Horizont Light Batten 높이 없음 → 7.73m",
+  "[가정] No.3 Suspension Light 높이 없음 → 7.73m",
+  "[가정] No.2 Suspension Light 높이 없음 → 7.73m",
+  "[가정] No.1 Suspension Light 높이 없음 → 7.73m",
+  "조명기 63대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 63"
+ ],
+ "rig": [
+  {
+   "name": "Horizont Light Batten",
+   "kind": "light",
+   "z": -6.253,
+   "y": 7.73,
+   "x0": -4.8,
+   "x1": 4.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.3 Suspension Light",
+   "kind": "light",
+   "z": -5.404,
+   "y": 7.73,
+   "x0": -4.8,
+   "x1": 4.8,
+   "assumed": true,
+   "count": 13,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.2 Suspension Light",
+   "kind": "light",
+   "z": -3.096,
+   "y": 7.73,
+   "x0": -4.8,
+   "x1": 4.8,
+   "assumed": true,
+   "count": 18,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.1 Suspension Light",
+   "kind": "light",
+   "z": -1.091,
+   "y": 7.73,
+   "x0": -4.8,
+   "x1": 4.8,
+   "assumed": true,
+   "count": 21,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1 Ceiling (객석 천장 조명 배튼)",
+   "kind": "light",
+   "z": 6.5,
+   "y": 8.1,
+   "x0": -4.8,
+   "x1": 4.8,
+   "assumed": true,
+   "count": 11,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Horizont Curtain",
+   "kind": "fly",
+   "z": -7.357,
+   "y": 7.73,
+   "x0": -4.8,
+   "x1": 4.8,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.2 Draw (Cover) Curtain",
+   "kind": "fly",
+   "z": -7.093,
+   "y": 7.73,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Flag Batten",
+   "kind": "fly",
+   "z": -6.66,
+   "y": 7.73,
+   "x0": -4.8,
+   "x1": 4.8,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.7 Set",
+   "kind": "fly",
+   "z": -5.854,
+   "y": 7.73,
+   "x0": -4.8,
+   "x1": 4.8,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.6 Set",
+   "kind": "fly",
+   "z": -4.702,
+   "y": 7.73,
+   "x0": -4.8,
+   "x1": 4.8,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.5 Set",
+   "kind": "fly",
+   "z": -4.3,
+   "y": 7.73,
+   "x0": -4.8,
+   "x1": 4.8,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.4 Set",
+   "kind": "fly",
+   "z": -3.901,
+   "y": 7.73,
+   "x0": -4.8,
+   "x1": 4.8,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.3 Set",
+   "kind": "fly",
+   "z": -3.499,
+   "y": 7.73,
+   "x0": -4.8,
+   "x1": 4.8,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.1 Draw Curtain",
+   "kind": "fly",
+   "z": -2.68,
+   "y": 7.73,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Roll Screen",
+   "kind": "fly",
+   "z": -2.091,
+   "y": 7.73,
+   "x0": -2.9,
+   "x1": 2.9,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.2 Set",
+   "kind": "fly",
+   "z": -1.793,
+   "y": 7.73,
+   "x0": -4.8,
+   "x1": 4.8,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.1 Set",
+   "kind": "fly",
+   "z": -1.494,
+   "y": 7.73,
+   "x0": -4.8,
+   "x1": 4.8,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Contour Curtain",
+   "kind": "fly",
+   "z": -0.693,
+   "y": 7.73,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Placard Batten",
+   "kind": "fly",
+   "z": -0.294,
+   "y": 7.73,
+   "x0": -4.8,
+   "x1": 4.8,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -7.33,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 3.92,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 2.42,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel 1kW (Robert Juliet)",
+   "c": 25,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS Source Four 50°",
+   "c": 11,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four Zoom 15-30°",
+   "c": 11,
+   "k": "ers"
+  },
+  {
+   "t": "PAR64 CP62 MFL (KUPO)",
+   "c": 16,
+   "k": "par"
+  }
+ ]
+}

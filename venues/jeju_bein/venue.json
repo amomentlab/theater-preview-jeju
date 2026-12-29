@@ -1,0 +1,171 @@
+{
+ "id": "jeju_bein",
+ "name": "BeIN(비인) 제주콘텐츠진흥원 — 기본 배치",
+ "glb": "venues/jeju_bein/jeju_bein.glb",
+ "region": "제주 제주시",
+ "kind": "blackbox",
+ "seats_spec": 177,
+ "seats_built": 177,
+ "fixtures_built": 0,
+ "info": "BeIN(비인) 제주콘텐츠진흥원 — 기본 배치 — 조사(spec.json) 기반 자동 생성. 좌석 177석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 7.0,
+ "screen": [
+  0,
+  2.2,
+  -3.0
+ ],
+ "dims": {
+  "name": "BeIN(비인) 제주콘텐츠진흥원 — 기본 배치",
+  "stageW": 10.0,
+  "stageD": 6.0,
+  "stageH": 0.6,
+  "apronD": 0.0,
+  "proW": 10.0,
+  "proH": 8.1,
+  "houseW": 23.1,
+  "houseD": 13.0,
+  "ceilH": 8.1,
+  "roomD": 8.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 7.0,
+ "hang_h": 7.6,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 14,
+ "sources": [
+  "refs/site_img_guide_theater01_01.png",
+  "refs/site_img_guide_theater01_02.png",
+  "refs/site_img_guide_theater01_03.png",
+  "refs/site_img_guide_theater01_04.png",
+  "refs/site_img_guide_theater01_05.png",
+  "refs/site_img_guide_theater01_06.png"
+ ],
+ "build_log": [
+  "좌석 생성 177석 (spec seats_total=177)",
+  "라인셋 스크린 높이 8.8 → 6.7 (그리드 7.00m(spec stage.grid_height)−0.3)",
+  "라인셋 1개 (배튼 높이 [가정] 8.8m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "무대 위 조명 1",
+   "kind": "light",
+   "z": -1.0,
+   "y": 6.5,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "무대 위 조명 2",
+   "kind": "light",
+   "z": -3.5,
+   "y": 6.5,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 위 조명",
+   "kind": "light",
+   "z": 3.0,
+   "y": 6.5,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "스크린",
+   "kind": "fly",
+   "z": -6.5,
+   "y": 6.7,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 8.8,
+   "clamp_by": "그리드 7.00m(spec stage.grid_height)−0.3"
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -6.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

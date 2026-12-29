@@ -1,0 +1,661 @@
+{
+ "id": "seogwipo_arts_grand",
+ "name": "서귀포예술의전당 대극장",
+ "glb": "venues/seogwipo_arts_grand/seogwipo_arts_grand.glb",
+ "region": "제주 서귀포시",
+ "kind": "proscenium",
+ "seats_spec": 802,
+ "seats_built": 800,
+ "fixtures_built": 68,
+ "info": "서귀포예술의전당 대극장 — 조사(spec.json) 기반 자동 생성. 좌석 800석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 474대 · 모델에 68대 작도",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 15.9,
+ "screen": [
+  0,
+  2.48,
+  -6.5
+ ],
+ "dims": {
+  "name": "서귀포예술의전당 대극장",
+  "stageW": 28.94,
+  "stageD": 13.0,
+  "stageH": 0.88,
+  "apronD": 1.1,
+  "proW": 16.14,
+  "proH": 9.0,
+  "houseW": 26.0,
+  "houseD": 24.1,
+  "ceilH": 16.5,
+  "stageX": [
+   -14.47,
+   24.07
+  ]
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3a40",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 474,
+ "fit_depth": 10.17,
+ "grid_h": 21.07,
+ "hang_h": 21.95,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 11,
+ "sources": [
+  "refs/unzip/대극장 무대도면/대극장 단면도.pdf",
+  "refs/unzip/대극장 무대도면/대극장 평면도.pdf",
+  "refs/unzip/대극장 무대도면/서귀포예술의전당 대극장 BATTEN PLAN.pdf",
+  "refs/unzip/대극장 무대도면/서귀포예술의전당 대극장 GROUND PLAN(반입구).pdf",
+  "refs/site_대극장_좌석배치도_1F.jpg",
+  "refs/site_대극장_좌석배치도_2F.jpg",
+  "refs/unzip/대극장 기계설비.xlsx",
+  "refs/unzip/대극장 조명기술 자료/1-1. 대극장 조명장비 리스트 (20260527).pdf"
+ ],
+ "build_log": [
+  "날개 따로 그림: 무대 폭 28.94 (spec) · 날개 바깥 x -14.47 ~ 24.07 (프로시니엄 16.14 + 날개 6.4/16.0)",
+  "좌석 생성 800석 (spec seats_total=802)",
+  "라인셋 33개 (배튼 높이 [가정] 11.08m)",
+  "[가정] Upper Horizont 높이 없음 → 11.08m",
+  "[가정] NO.4 SUS 높이 없음 → 11.08m",
+  "[가정] NO.3 SUS 높이 없음 → 11.08m",
+  "[가정] NO.2 SUS 높이 없음 → 11.08m",
+  "[가정] NO.1 SUS 높이 없음 → 11.08m",
+  "조명기 68대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 474"
+ ],
+ "rig": [
+  {
+   "name": "Upper Horizont",
+   "kind": "light",
+   "z": -8.707,
+   "y": 11.08,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.4 SUS",
+   "kind": "light",
+   "z": -8.291,
+   "y": 11.08,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": 10,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.3 SUS",
+   "kind": "light",
+   "z": -6.199,
+   "y": 11.08,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": 12,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.2 SUS",
+   "kind": "light",
+   "z": -4.163,
+   "y": 11.08,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": 12,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.1 SUS",
+   "kind": "light",
+   "z": -2.011,
+   "y": 11.08,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": 12,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Apron Light",
+   "kind": "light",
+   "z": 1.416,
+   "y": 16.0,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": 12,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 천장 조명실(앞)",
+   "kind": "light",
+   "z": 14.3,
+   "y": 13.4,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 천장 조명실(뒤)",
+   "kind": "light",
+   "z": 23.4,
+   "y": 15.9,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "측면투광실 하수",
+   "kind": "boom",
+   "z": 9.9,
+   "y": 11.0,
+   "x0": -11.8,
+   "x1": -11.8,
+   "assumed": true,
+   "count": 5,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "측면투광실 상수",
+   "kind": "boom",
+   "z": 9.9,
+   "y": 11.0,
+   "x0": 11.8,
+   "x1": 11.8,
+   "assumed": true,
+   "count": 5,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Horizont(Black)",
+   "kind": "fly",
+   "z": -10.165,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Horizont(White)",
+   "kind": "fly",
+   "z": -9.957,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.4 Draw",
+   "kind": "fly",
+   "z": -9.619,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.14 SET",
+   "kind": "fly",
+   "z": -9.217,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.13 SET",
+   "kind": "fly",
+   "z": -9.016,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.3 Upper Sound Reflection",
+   "kind": "fly",
+   "z": -7.809,
+   "y": 11.08,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.12 SET",
+   "kind": "fly",
+   "z": -7.414,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.11 SET",
+   "kind": "fly",
+   "z": -7.111,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.3 Draw",
+   "kind": "fly",
+   "z": -6.78,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.10 SET",
+   "kind": "fly",
+   "z": -6.541,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.9 SET",
+   "kind": "fly",
+   "z": -5.864,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.8 SET",
+   "kind": "fly",
+   "z": -5.614,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.7 SET",
+   "kind": "fly",
+   "z": -5.339,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.6 SET",
+   "kind": "fly",
+   "z": -5.072,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.2 Upper Sound Reflection",
+   "kind": "fly",
+   "z": -4.716,
+   "y": 11.08,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.5 SET",
+   "kind": "fly",
+   "z": -3.772,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Front Screen",
+   "kind": "fly",
+   "z": -3.54,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.2 Draw",
+   "kind": "fly",
+   "z": -3.244,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.4 SET",
+   "kind": "fly",
+   "z": -2.899,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.3 SET",
+   "kind": "fly",
+   "z": -2.656,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.2 SET",
+   "kind": "fly",
+   "z": -2.409,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.1 Upper Sound Reflection",
+   "kind": "fly",
+   "z": -1.68,
+   "y": 11.08,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.1 SET",
+   "kind": "fly",
+   "z": -1.096,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.1 Draw",
+   "kind": "fly",
+   "z": -0.757,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "MAIN",
+   "kind": "fly",
+   "z": -0.419,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Safety",
+   "kind": "fly",
+   "z": -0.074,
+   "y": 11.08,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -10.17,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 6.4,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 16.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel 1.5kW (Robert Juliet)",
+   "c": 48,
+   "k": "fresnel"
+  },
+  {
+   "t": "Fresnel 1kW (Robert Juliet)",
+   "c": 10,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS Source Four 10°",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four 19°",
+   "c": 20,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four 26°",
+   "c": 60,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four 36°",
+   "c": 35,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four 50°",
+   "c": 32,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four Zoom 15-30°",
+   "c": 86,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four Zoom 25-50°",
+   "c": 20,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom DN 205 (ADB)",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "PAR64 (KUPO)",
+   "c": 44,
+   "k": "par"
+  },
+  {
+   "t": "PAR46 (KUPO)",
+   "c": 80,
+   "k": "par"
+  },
+  {
+   "t": "Follow Spot 2.5kW (Robert Juliet)",
+   "c": 2,
+   "k": "follow"
+  },
+  {
+   "t": "Fog Generator FQ-100",
+   "c": 1,
+   "k": "haze"
+  },
+  {
+   "t": "Hazer HZ-400",
+   "c": 2,
+   "k": "haze"
+  },
+  {
+   "t": "Dry Fog DNG200",
+   "c": 2,
+   "k": "haze"
+  },
+  {
+   "t": "Moving Spot VL4000 SPOT",
+   "c": 5,
+   "k": ""
+  },
+  {
+   "t": "Moving Wash ROBIN SPIIDER",
+   "c": 10,
+   "k": "mvw"
+  }
+ ]
+}
